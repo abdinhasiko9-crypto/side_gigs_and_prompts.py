@@ -1,4 +1,4 @@
-# Snabba Digitala Swish-Gig & AI-Prompter (2026-12-06 20:31)
+# Snabba Digitala Swish-Gig & AI-Prompter (2026-12-07 21:41)
 
 ## Dagens huvudgig: Enkel 1-sidig demosida för lokal verksamhet
 * **Upplägg / Pris:** 500–1 200 kr via Swish
@@ -23,12 +23,12 @@ Lokala företag utan hemsida tappar kunder som bara kollar Google eller karta sn
 ## Färdiga AI-prompter för att göra jobbet snabbt
 
 ### 1. Prompt för att bygga utkastet snabbt
-> Skapa ett färdigt, rent och ljus, luftig och lättläst i mobilen utkast för "Enkel 1-sidig demosida för lokal verksamhet".
+> Skapa ett färdigt, rent och mörk och stilren med tydliga rubriker utkast för "Enkel 1-sidig demosida för lokal verksamhet".
 > Håll språket på naturlig svenska, undvik krångliga fackord och gör det lätt att läsa i mobilen.
 > Ge mig färdig text/struktur direkt så jag kan anpassa och leverera snabbt.
 
 ### 2. Prompt för bild eller visuell layout
-> Skapa en ljus, luftig och lättläst i mobilen visuell idé / bildprompt för "Enkel 1-sidig demosida för lokal verksamhet".
+> Skapa en mörk och stilren med tydliga rubriker visuell idé / bildprompt för "Enkel 1-sidig demosida för lokal verksamhet".
 > Fokus på tydlig struktur, bra läsbarhet, ren bakgrund och inga röriga detaljer eller oläslig text.
 
 ### 3. Prompt för att förbättra & korta ner innan leverans
