@@ -1,15 +1,15 @@
-# Snabba Digitala Swish-Gig & AI-Prompter (2026-12-08 20:14)
+# Snabba Digitala Swish-Gig & AI-Prompter (2026-12-09 23:20)
 
-## Dagens huvudgig: Kompakt studie- eller översiktsblad (digitalt)
-* **Upplägg / Pris:** 100–250 kr via Swish
-* **Tidsåtgång:** 20–40 min per blad
+## Dagens huvudgig: Färdig bild- eller omslagsmall till inlägg/profil
+* **Upplägg / Pris:** 200–450 kr via Swish
+* **Tidsåtgång:** 20–45 min per paket
 * **Startkostnad:** 0 kr
 
 ### Hur det funkar i praktiken
-Elever och studenter fastnar ofta i långa anteckningar innan prov. Du sammanfattar ett avgränsat område till tydliga punkter, nyckelbegrepp och snabba minnesstöd som går att läsa på mobilen direkt efter Swish-betalning.
+Småföretag och kreatörer behöver ofta rena omslagsbilder, erbjudandekort eller profilbilder men har inte tid att designa själva. Du tar fram en tydlig bild/mall, rensar bort textröra och levererar färdiga format för mobil och skärm mot Swish.
 
 ### Kort meddelande att skicka (Swish-upplägg)
-> Hej! Jag har gjort en kort och tydlig sammanfattning med nyckelpunkter och exempel – 100–250 kr via Swish via Swish om du vill ha hela.
+> Hej! Jag kan ta fram ett par rena, snygga bilder/mallar anpassade för era inlägg eller profil – 200–450 kr via Swish via Swish.
 
 ---
 
@@ -23,12 +23,12 @@ Elever och studenter fastnar ofta i långa anteckningar innan prov. Du sammanfat
 ## Färdiga AI-prompter för att göra jobbet snabbt
 
 ### 1. Prompt för att bygga utkastet snabbt
-> Skapa ett färdigt, rent och ren och modern med hög kontrast utkast för "Kompakt studie- eller översiktsblad (digitalt)".
+> Skapa ett färdigt, rent och ren och modern med hög kontrast utkast för "Färdig bild- eller omslagsmall till inlägg/profil".
 > Håll språket på naturlig svenska, undvik krångliga fackord och gör det lätt att läsa i mobilen.
 > Ge mig färdig text/struktur direkt så jag kan anpassa och leverera snabbt.
 
 ### 2. Prompt för bild eller visuell layout
-> Skapa en ren och modern med hög kontrast visuell idé / bildprompt för "Kompakt studie- eller översiktsblad (digitalt)".
+> Skapa en ren och modern med hög kontrast visuell idé / bildprompt för "Färdig bild- eller omslagsmall till inlägg/profil".
 > Fokus på tydlig struktur, bra läsbarhet, ren bakgrund och inga röriga detaljer eller oläslig text.
 
 ### 3. Prompt för att förbättra & korta ner innan leverans
