@@ -1,4 +1,4 @@
-# Snabba Digitala Swish-Gig & AI-Prompter (2026-12-19 13:59)
+# Snabba Digitala Swish-Gig & AI-Prompter (2026-12-20 14:18)
 
 ## Dagens huvudgig: 1-sidig QR-meny för café, pizzeria eller matställe
 * **Upplägg / Pris:** 300–600 kr via Swish
@@ -23,12 +23,12 @@ Många mindre matställen har en gammal PDF-meny eller ingen mobilvänlig meny a
 ## Färdiga AI-prompter för att göra jobbet snabbt
 
 ### 1. Prompt för att bygga utkastet snabbt
-> Skapa ett färdigt, rent och ren och modern med hög kontrast utkast för "1-sidig QR-meny för café, pizzeria eller matställe".
+> Skapa ett färdigt, rent och ljus, luftig och lättläst i mobilen utkast för "1-sidig QR-meny för café, pizzeria eller matställe".
 > Håll språket på naturlig svenska, undvik krångliga fackord och gör det lätt att läsa i mobilen.
 > Ge mig färdig text/struktur direkt så jag kan anpassa och leverera snabbt.
 
 ### 2. Prompt för bild eller visuell layout
-> Skapa en ren och modern med hög kontrast visuell idé / bildprompt för "1-sidig QR-meny för café, pizzeria eller matställe".
+> Skapa en ljus, luftig och lättläst i mobilen visuell idé / bildprompt för "1-sidig QR-meny för café, pizzeria eller matställe".
 > Fokus på tydlig struktur, bra läsbarhet, ren bakgrund och inga röriga detaljer eller oläslig text.
 
 ### 3. Prompt för att förbättra & korta ner innan leverans
