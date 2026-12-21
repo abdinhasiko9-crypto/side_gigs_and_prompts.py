@@ -1,4 +1,4 @@
-# Snabba Digitala Swish-Gig & AI-Prompter (2026-12-20 14:18)
+# Snabba Digitala Swish-Gig & AI-Prompter (2026-12-21 17:47)
 
 ## Dagens huvudgig: 1-sidig QR-meny för café, pizzeria eller matställe
 * **Upplägg / Pris:** 300–600 kr via Swish
@@ -13,22 +13,22 @@ Många mindre matställen har en gammal PDF-meny eller ingen mobilvänlig meny a
 
 ---
 
-## Bonusgig att ha i bakfickan: Kompakt studie- eller översiktsblad (digitalt)
-* **Upplägg / Pris:** 100–250 kr via Swish
-* **Tidsåtgång:** 20–40 min per blad
-* **Kort förklaring:** Elever och studenter fastnar ofta i långa anteckningar innan prov. Du sammanfattar ett avgränsat område till tydliga punkter, nyckelbegrepp och snabba minnesstöd som går att läsa på mobilen direkt efter Swish-betalning.
+## Bonusgig att ha i bakfickan: Färdig bild- eller omslagsmall till inlägg/profil
+* **Upplägg / Pris:** 200–450 kr via Swish
+* **Tidsåtgång:** 20–45 min per paket
+* **Kort förklaring:** Småföretag och kreatörer behöver ofta rena omslagsbilder, erbjudandekort eller profilbilder men har inte tid att designa själva. Du tar fram en tydlig bild/mall, rensar bort textröra och levererar färdiga format för mobil och skärm mot Swish.
 
 ---
 
 ## Färdiga AI-prompter för att göra jobbet snabbt
 
 ### 1. Prompt för att bygga utkastet snabbt
-> Skapa ett färdigt, rent och ljus, luftig och lättläst i mobilen utkast för "1-sidig QR-meny för café, pizzeria eller matställe".
+> Skapa ett färdigt, rent och mörk och stilren med tydliga rubriker utkast för "1-sidig QR-meny för café, pizzeria eller matställe".
 > Håll språket på naturlig svenska, undvik krångliga fackord och gör det lätt att läsa i mobilen.
 > Ge mig färdig text/struktur direkt så jag kan anpassa och leverera snabbt.
 
 ### 2. Prompt för bild eller visuell layout
-> Skapa en ljus, luftig och lättläst i mobilen visuell idé / bildprompt för "1-sidig QR-meny för café, pizzeria eller matställe".
+> Skapa en mörk och stilren med tydliga rubriker visuell idé / bildprompt för "1-sidig QR-meny för café, pizzeria eller matställe".
 > Fokus på tydlig struktur, bra läsbarhet, ren bakgrund och inga röriga detaljer eller oläslig text.
 
 ### 3. Prompt för att förbättra & korta ner innan leverans
