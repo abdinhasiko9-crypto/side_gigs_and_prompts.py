@@ -1,4 +1,4 @@
-# Snabba Digitala Swish-Gig & AI-Prompter (2026-12-30 15:57)
+# Snabba Digitala Swish-Gig & AI-Prompter (2026-12-31 16:14)
 
 ## Dagens huvudgig: Snabb text-, rubrik- och annonsstädning
 * **Upplägg / Pris:** 150–350 kr via Swish
@@ -13,10 +13,10 @@ Många har röriga beskrivningar till sina tjänster, inlägg eller annonser som
 
 ---
 
-## Bonusgig att ha i bakfickan: Färdig bild- eller omslagsmall till inlägg/profil
-* **Upplägg / Pris:** 200–450 kr via Swish
-* **Tidsåtgång:** 20–45 min per paket
-* **Kort förklaring:** Småföretag och kreatörer behöver ofta rena omslagsbilder, erbjudandekort eller profilbilder men har inte tid att designa själva. Du tar fram en tydlig bild/mall, rensar bort textröra och levererar färdiga format för mobil och skärm mot Swish.
+## Bonusgig att ha i bakfickan: Kompakt studie- eller översiktsblad (digitalt)
+* **Upplägg / Pris:** 100–250 kr via Swish
+* **Tidsåtgång:** 20–40 min per blad
+* **Kort förklaring:** Elever och studenter fastnar ofta i långa anteckningar innan prov. Du sammanfattar ett avgränsat område till tydliga punkter, nyckelbegrepp och snabba minnesstöd som går att läsa på mobilen direkt efter Swish-betalning.
 
 ---
 
